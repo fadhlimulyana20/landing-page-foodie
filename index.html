@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Healthy Food Delivery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'orange-primary': '#FF8A00',
+                        'orange-light': '#FFF4E6',
+                        'dark-text': '#2D2D2D'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'ui-sans-serif', 'system-ui']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm py-4 px-6">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-orange-primary rounded-full flex items-center justify-center">
+                    <i class="fas fa-utensils text-white text-sm"></i>
+                </div>
+                <span class="text-xl font-bold text-dark-text">Foodie</span>
+            </div>
+            
+            <!-- Navigation Menu -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#" class="text-orange-primary font-medium">Home</a>
+                <a href="#" class="text-gray-600 hover:text-orange-primary transition-colors">Our Menu</a>
+                <a href="#" class="text-gray-600 hover:text-orange-primary transition-colors">Foods</a>
+                <a href="#" class="text-gray-600 hover:text-orange-primary transition-colors">About Us</a>
+                <a href="#" class="text-gray-600 hover:text-orange-primary transition-colors">Contact Us</a>
+            </div>
+            
+            <!-- Login Button -->
+            <button class="border border-orange-primary text-orange-primary px-6 py-2 rounded-full hover:bg-orange-primary hover:text-white transition-colors">
+                Login
+            </button>
+            
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden">
+                <i class="fas fa-bars text-gray-600"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-orange-light py-16 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="space-y-6">
+                    <h1 class="text-5xl md:text-6xl font-bold text-dark-text leading-tight">
+                        Desire <span class="bg-orange-primary text-white px-4 py-2 rounded-lg">Food</span><br>
+                        for Your Taste
+                    </h1>
+                    
+                    <p class="text-gray-600 text-lg max-w-md">
+                        Food is what we eat to stay alive and healthy. It comes in many different forms and flavors, from fruits and vegetables to meats and grains.
+                    </p>
+                    
+                    <button class="bg-orange-primary text-white px-8 py-3 rounded-lg hover:bg-orange-600 transition-colors font-medium">
+                        Order Now
+                    </button>
+                    
+                    <!-- User Rating -->
+                    <div class="flex items-center space-x-3 pt-4">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face&facepad=2&fm=jpg" 
+                             alt="User" class="w-10 h-10 rounded-full">
+                        <div>
+                            <div class="flex items-center space-x-1">
+                                <span class="font-semibold text-dark-text">Ali Ahmad</span>
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="text-sm text-gray-500">4.5</span>
+                            </div>
+                            <span class="text-sm text-gray-500">5 stars</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Content - Food Image with Cards -->
+                <div class="relative">
+                    <div class="bg-orange-primary rounded-3xl p-8 relative overflow-hidden">
+                        <!-- Food Images -->
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=150&h=150&fit=crop" 
+                                 alt="Food 1" class="w-full h-32 object-cover rounded-xl">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=150&h=150&fit=crop" 
+                                 alt="Food 2" class="w-full h-32 object-cover rounded-xl">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=150&h=150&fit=crop" 
+                                 alt="Food 3" class="w-full h-32 object-cover rounded-xl">
+                            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=150&h=150&fit=crop" 
+                                 alt="Food 4" class="w-full h-32 object-cover rounded-xl">
+                        </div>
+                        
+                        <!-- Delivery Info Card -->
+                        <div class="absolute top-4 right-4 bg-white rounded-lg p-3 shadow-lg">
+                            <div class="flex items-center space-x-2">
+                                <i class="fas fa-truck text-orange-primary"></i>
+                                <div>
+                                    <div class="text-sm font-semibold">Delivery</div>
+                                    <div class="text-xs text-gray-500">Order Anything</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Location Card -->
+                        <div class="absolute bottom-4 left-4 bg-white rounded-lg p-3 shadow-lg">
+                            <div class="flex items-center space-x-2">
+                                <i class="fas fa-map-marker-alt text-orange-primary"></i>
+                                <div>
+                                    <div class="text-sm font-semibold">Location</div>
+                                    <div class="text-xs text-gray-500">28 streets</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Competitive Advantages Section -->
+    <section class="py-16 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <!-- Quality Food -->
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto">
+                        <i class="fas fa-award text-red-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark-text">Quality Food</h3>
+                    <p class="text-gray-600 text-sm">
+                        Contrary to popular belief, Lorem Ipsum is not simply random text.
+                    </p>
+                    <a href="#" class="text-orange-primary font-medium text-sm hover:underline">Learn More</a>
+                </div>
+                
+                <!-- Fast Delivery -->
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto">
+                        <i class="fas fa-shipping-fast text-blue-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark-text">Fast Delivery</h3>
+                    <p class="text-gray-600 text-sm">
+                        Contrary to popular belief, Lorem Ipsum is not simply random text.
+                    </p>
+                    <a href="#" class="text-orange-primary font-medium text-sm hover:underline">Learn More</a>
+                </div>
+                
+                <!-- Cash by Hand -->
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto">
+                        <i class="fas fa-hand-holding-usd text-green-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark-text">Cash by Hand</h3>
+                    <p class="text-gray-600 text-sm">
+                        Contrary to popular belief, Lorem Ipsum is not simply random text.
+                    </p>
+                    <a href="#" class="text-orange-primary font-medium text-sm hover:underline">Learn More</a>
+                </div>
+                
+                <!-- Check out -->
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto">
+                        <i class="fas fa-check-circle text-purple-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark-text">Check out</h3>
+                    <p class="text-gray-600 text-sm">
+                        Contrary to popular belief, Lorem Ipsum is not simply random text.
+                    </p>
+                    <a href="#" class="text-orange-primary font-medium text-sm hover:underline">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why People Choose Us Section -->
+    <section class="py-16 px-6 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left - Food Image -->
+                <div class="order-2 md:order-1">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&h=400&fit=crop" 
+                         alt="Healthy Food Bowl" class="w-full h-96 object-cover rounded-2xl shadow-lg">
+                </div>
+                
+                <!-- Right - Content -->
+                <div class="order-1 md:order-2 space-y-8">
+                    <h2 class="text-4xl font-bold text-dark-text">Why People Choose us?</h2>
+                    
+                    <!-- Convenient and Reliable -->
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-orange-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-clock text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-dark-text mb-2">Convenient and Reliable</h3>
+                            <p class="text-gray-600">
+                                Whether you dine in, take out, or order delivery, our service is convenient, fast, and reliable, making mealtimes hassle-free.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Variety of Options -->
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-yellow-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-utensils text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-dark-text mb-2">Variety of Options</h3>
+                            <p class="text-gray-600">
+                                From hearty meals to light snacks, we offer a wide range of options to suit every taste and craving.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Eat Burger -->
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-orange-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-hamburger text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-dark-text mb-2">Eat Burger</h3>
+                            <p class="text-gray-600">
+                                Our burgers are grilled to perfection, with juicy patties and flavorful toppings that make every bite a delicious experience.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Best Dishes Section -->
+    <section class="py-16 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <!-- Section Header -->
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-dark-text mb-4">Our Best Dishes</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Discover our most popular and delicious dishes, carefully crafted with fresh ingredients and authentic flavors.
+                </p>
+            </div>
+            
+            <!-- Dishes Grid -->
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Margherita Pizza -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=400&h=250&fit=crop" 
+                         alt="Margherita Pizza" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark-text mb-2">Margherita Pizza</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Fresh tomatoes, mozzarella cheese, and basil on a crispy crust
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-orange-primary">$ 12.99</span>
+                            <button class="bg-orange-primary text-white px-6 py-2 rounded-lg hover:bg-orange-600 transition-colors">
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Classic Burger -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=250&fit=crop" 
+                         alt="Classic Burger" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark-text mb-2">Classic Burger</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Juicy beef patty with lettuce, tomato, and our special sauce
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-orange-primary">$ 9.99</span>
+                            <button class="bg-orange-primary text-white px-6 py-2 rounded-lg hover:bg-orange-600 transition-colors">
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Creamy Pasta -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5?w=400&h=250&fit=crop" 
+                         alt="Creamy Pasta" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark-text mb-2">Creamy Pasta</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Rich and creamy pasta with herbs and parmesan cheese
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-orange-primary">$ 11.99</span>
+                            <button class="bg-orange-primary text-white px-6 py-2 rounded-lg hover:bg-orange-600 transition-colors">
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-orange-primary rounded-full flex items-center justify-center">
+                            <i class="fas fa-utensils text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold">Foodie</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Delivering healthy and delicious food to your doorstep with love and care.
+                    </p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-orange-primary transition-colors">Home</a></li>
+                        <li><a href="#" class="hover:text-orange-primary transition-colors">Menu</a></li>
+                        <li><a href="#" class="hover:text-orange-primary transition-colors">About</a></li>
+                        <li><a href="#" class="hover:text-orange-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact Info</h3>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-phone text-orange-primary"></i>
+                            <span>+1 234 567 890</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-envelope text-orange-primary"></i>
+                            <span>info@foodie.com</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i class="fas fa-map-marker-alt text-orange-primary"></i>
+                            <span>123 Food Street</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Follow Us -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+                    <div class="flex space-x-3">
+                        <a href="#" class="w-10 h-10 bg-orange-primary rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="fab fa-facebook-f text-white"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-orange-primary rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="fab fa-twitter text-white"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-orange-primary rounded-full flex items-center justify-center hover:bg-orange-600 transition-colors">
+                            <i class="fab fa-instagram text-white"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-400 text-sm">
+                © 2025 Foodie. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
